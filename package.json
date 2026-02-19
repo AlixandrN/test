@@ -1,0 +1,37 @@
+{
+    "name": "test",
+    "version": "1.0.0",
+    "description": "",
+    "homepage": "https://github.com/AlixandrN/test#readme",
+    "bugs": {
+        "url": "https://github.com/AlixandrN/test/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/AlixandrN/test.git"
+    },
+    "license": "ISC",
+    "author": "Aliaksandr",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "nodemon --inspect index.js",
+        "build": "npm run lint && npm run prettier:check",
+        "lint": "eslint .",
+        "prettier:check": "prettier --check .",
+        "format": "prettier --write ."
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "eslint": "^10.0.0",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-prettier": "^5.5.5",
+        "globals": "^17.3.0",
+        "nodemon": "^3.1.11",
+        "prettier": "^3.8.1"
+    },
+    "dependencies": {
+        "dotenv": "^17.3.1"
+    }
+}
