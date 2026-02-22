@@ -3,7 +3,7 @@ import { createServer } from 'http';
 
 config();
 
-let PORT = process.env.PORT || 3000;
+let PORT = process.env.PORT || 5000;
 
 const server = createServer((req, res) => {
     res.end('Server is working...');
